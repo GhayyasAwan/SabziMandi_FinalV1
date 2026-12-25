@@ -640,12 +640,12 @@
             this.lblState.LocationFloat = new DevExpress.Utils.PointFloat(100.7758F, 132.5F);
             this.lblState.Name = "lblState";
             this.lblState.Padding = new DevExpress.XtraPrinting.PaddingInfo(2F, 10F, 0F, 0F, 100F);
-            this.lblState.SizeF = new System.Drawing.SizeF(56.66669F, 33.12497F);
+            this.lblState.SizeF = new System.Drawing.SizeF(56.66671F, 33.12497F);
             this.lblState.StylePriority.UseFont = false;
             this.lblState.StylePriority.UsePadding = false;
             this.lblState.StylePriority.UseTextAlignment = false;
             this.lblState.Text = "lblState";
-            this.lblState.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleRight;
+            this.lblState.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
             this.lblState.TextFitMode = DevExpress.XtraReports.UI.TextFitMode.ShrinkOnly;
             this.lblState.Visible = false;
             // 
@@ -1084,7 +1084,7 @@
             this.PageWidthF = 826.7717F;
             this.PaperKind = DevExpress.Drawing.Printing.DXPaperKind.A4;
             this.TextAlignment = DevExpress.XtraPrinting.TextAlignment.TopRight;
-            this.Version = "25.2";
+            this.Version = "26.1";
             xrWatermark1.Id = "Watermark1";
             this.Watermarks.AddRange(new DevExpress.XtraPrinting.Drawing.Watermark[] {
             xrWatermark1});

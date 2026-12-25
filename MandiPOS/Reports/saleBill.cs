@@ -107,35 +107,37 @@ namespace MandiPOS.Reports
             _total.Text = total.ToString("N0");
             _expenses.Text = total.ToString("N0");
             _netSale.Text = (Grossale - total).ToString("N0");
-            if (sale.PaidAmount != 0)
+            lblstate2.Text = string.Empty;
+            lblNetPaid.Visible = lblNetPaidValue.Visible = true;
+            lblNetPaidValue.Text = sale.PaidAmount.ToString("0,0.##");
+            decimal tobePaid = (Grossale - total) - sale.PaidAmount;
+            if (tobePaid != 0)
             {
-                lblstate2.Text = string.Empty;
-                lblNetPaid.Visible = lblNetPaidValue.Visible = true;
-                lblNetPaidValue.Text = sale.PaidAmount.ToString("0,0.##");
-                decimal tobePaid = (Grossale - total) - sale.PaidAmount;
-                if (tobePaid != 0)
-                {
-                    lblRemAmount.Visible = lblRemAmountValue.Visible = true;
-                    lblRemAmountValue.Text = Math.Abs(tobePaid).ToString("0,0.##");
-                    lblRemAmountValue.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleRight;
-                    lblRemAmountValue.ForeColor = System.Drawing.Color.Black;
-                    lblState.Visible = true;
-                    lblState.Text = tobePaid > 0 ? "جمع" : "بنام";
-                }
-                else
-                {
-                    lblRemAmountValue.Visible = true;
-                    lblRemAmountValue.Text = "NIL";
-                    lblRemAmountValue.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
-                    lblRemAmountValue.Borders = DevExpress.XtraPrinting.BorderSide.None;
-                    lblRemAmountValue.BackColor = System.Drawing.Color.Transparent;
-                    lblRemAmountValue.ForeColor = System.Drawing.Color.ForestGreen;
-
-                }
+                lblRemAmount.Visible = lblRemAmountValue.Visible = true;
+                lblRemAmountValue.Text = Math.Abs(tobePaid).ToString("0,0.##");
+                lblRemAmountValue.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleRight;
+                lblRemAmountValue.ForeColor = System.Drawing.Color.Black;
+                lblState.Visible = true;
+                lblState.Text = tobePaid > 0 ? "جمع" : "بنام";
             }
             else
             {
-                lblstate2.Text = "جمع";
+                lblRemAmountValue.Visible = true;
+                lblRemAmountValue.Text = "NIL";
+                lblRemAmountValue.TextAlignment = DevExpress.XtraPrinting.TextAlignment.MiddleCenter;
+                lblRemAmountValue.Borders = DevExpress.XtraPrinting.BorderSide.None;
+                lblRemAmountValue.BackColor = System.Drawing.Color.Transparent;
+                lblRemAmountValue.ForeColor = System.Drawing.Color.ForestGreen;
+
+            }
+            if (sale.PaidAmount != 0)
+            {
+
+
+            }
+            else
+            {
+                // lblstate2.Text = "جمع";
             }
             this.CreateDocument();
             //lblPrintTime.Text = $"Print Time: {DateTime.Now:dd-MMM-yyyy hh:mm tt}";

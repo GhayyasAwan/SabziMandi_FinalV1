@@ -86,6 +86,7 @@
             this.btnViewReport = new Janus.Windows.EditControls.UIButton();
             this.chartDataBindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.bsSubParties = new System.Windows.Forms.BindingSource(this.components);
+            this.cbGroupWiseReport = new Janus.Windows.EditControls.UICheckBox();
             this.pnlMain.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.uiGroupBox1)).BeginInit();
             this.uiGroupBox1.SuspendLayout();
@@ -685,6 +686,7 @@
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.PeachPuff;
+            this.panel1.Controls.Add(this.cbGroupWiseReport);
             this.panel1.Controls.Add(this.cmbBaqayaSaleReport);
             this.panel1.Controls.Add(this.cbSummary);
             this.panel1.Controls.Add(this.cbIncludeZero);
@@ -928,6 +930,16 @@
             // 
             this.bsSubParties.DataSource = typeof(MandiPOS.CLasses.DetailAccountView);
             // 
+            // cbGroupWiseReport
+            // 
+            this.cbGroupWiseReport.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.cbGroupWiseReport.Location = new System.Drawing.Point(170, 125);
+            this.cbGroupWiseReport.Name = "cbGroupWiseReport";
+            this.cbGroupWiseReport.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.cbGroupWiseReport.Size = new System.Drawing.Size(104, 41);
+            this.cbGroupWiseReport.TabIndex = 27;
+            this.cbGroupWiseReport.Text = "مارکہ وار گروپ";
+            // 
             // frmReportsNew
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
@@ -1008,5 +1020,6 @@
         private Janus.Windows.EditControls.UICheckBox cbSummary;
         private Janus.Windows.EditControls.UIComboBox cmbBaqayaSaleReport;
         private System.Windows.Forms.RadioButton rb_Report23;
+        private Janus.Windows.EditControls.UICheckBox cbGroupWiseReport;
     }
 }

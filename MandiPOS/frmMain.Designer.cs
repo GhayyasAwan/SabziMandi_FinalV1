@@ -70,10 +70,12 @@
             this.lblFiscalYear = new System.Windows.Forms.Label();
             this.lblTime = new System.Windows.Forms.Label();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.animatedUrduLabel1 = new MandiPOS.AnimatedUrduLabel();
             this.menuStrip1.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // menuStrip1
@@ -212,9 +214,9 @@
             this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.toolStripStatusLabelUpdate,
             this.toolStripProgressBarDownload});
-            this.statusStrip1.Location = new System.Drawing.Point(0, 657);
+            this.statusStrip1.Location = new System.Drawing.Point(0, 655);
             this.statusStrip1.Name = "statusStrip1";
-            this.statusStrip1.Size = new System.Drawing.Size(1307, 22);
+            this.statusStrip1.Size = new System.Drawing.Size(1307, 24);
             this.statusStrip1.TabIndex = 1;
             this.statusStrip1.Text = "statusStrip1";
             // 
@@ -253,9 +255,9 @@
             this.panel1.Controls.Add(this.btnCity);
             this.panel1.Controls.Add(this.btnItem);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panel1.Location = new System.Drawing.Point(831, 87);
+            this.panel1.Location = new System.Drawing.Point(831, 82);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(476, 570);
+            this.panel1.Size = new System.Drawing.Size(476, 573);
             this.panel1.TabIndex = 4;
             // 
             // button1
@@ -553,11 +555,29 @@
             // 
             // panel2
             // 
+            this.panel2.Controls.Add(this.animatedUrduLabel1);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel2.Location = new System.Drawing.Point(0, 24);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1307, 63);
+            this.panel2.Size = new System.Drawing.Size(1307, 58);
             this.panel2.TabIndex = 8;
+            // 
+            // animatedUrduLabel1
+            // 
+            this.animatedUrduLabel1.Animation = MandiPOS.TextAnimation.SlideLeft;
+            this.animatedUrduLabel1.AnimationDuration = 35000;
+            this.animatedUrduLabel1.BackColor = System.Drawing.Color.Transparent;
+            this.animatedUrduLabel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.animatedUrduLabel1.Font = new System.Drawing.Font("Jameel Noori Nastaleeq", 25F);
+            this.animatedUrduLabel1.ForeColor = System.Drawing.Color.Black;
+            this.animatedUrduLabel1.FrameInterval = 5;
+            this.animatedUrduLabel1.Location = new System.Drawing.Point(0, 0);
+            this.animatedUrduLabel1.Name = "animatedUrduLabel1";
+            this.animatedUrduLabel1.RightToLeft = System.Windows.Forms.RightToLeft.Yes;
+            this.animatedUrduLabel1.RightToLeftText = false;
+            this.animatedUrduLabel1.Size = new System.Drawing.Size(1307, 58);
+            this.animatedUrduLabel1.TabIndex = 10;
+            this.animatedUrduLabel1.Text = "غیاث الدین اعوان";
             // 
             // frmMain
             // 
@@ -588,6 +608,7 @@
             this.statusStrip1.PerformLayout();
             this.panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.panel2.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -636,5 +657,6 @@
         private System.Windows.Forms.ToolStripMenuItem mnuCheckForUpdate;
         private System.Windows.Forms.ToolStripMenuItem rePostSalesToolStripMenuItem;
         private System.Windows.Forms.Button button1;
+        private AnimatedUrduLabel animatedUrduLabel1;
     }
 }

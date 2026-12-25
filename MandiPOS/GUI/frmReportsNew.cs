@@ -630,6 +630,8 @@ namespace MandiPOS.GUI
             cmbBaqayaSaleReport.Visible = ReportID == 22;
             cbIncludeZero.Visible = cbSummary.Visible = ReportID == 3;
             dtp.Value = dtp2.Value = DateTime.Now.Date;
+            cbGroupWiseReport.Visible = ReportID == 19;
+            cbGroupWiseReport.Checked = false;
         }
 
         private void UncheckAll(object sender)
@@ -814,11 +816,23 @@ Order By mas.id";
         {
             if (_pid.Text.toInt() > 0)
             {
-                using (new waitForm())
+                if (cbGroupWiseReport.Checked) //Grouped Report
                 {
-                    var report = new rptMasterSheet(_pid.Text.toInt(), dtp.Value.Date, dtp2.Value.Date);
-                    report.CreateDocument();
-                    ShowReport(report);
+                    using (new waitForm())
+                    {
+                        var report = new rptMasterSheetGrouped(_pid.Text.toInt(), dtp.Value.Date, dtp2.Value.Date);
+                        report.CreateDocument();
+                        ShowReport(report);
+                    }
+                }
+                else
+                {
+                    using (new waitForm())
+                    {
+                        var report = new rptMasterSheet(_pid.Text.toInt(), dtp.Value.Date, dtp2.Value.Date);
+                        report.CreateDocument();
+                        ShowReport(report);
+                    }
                 }
             }
             else

@@ -43,41 +43,42 @@ namespace MandiPOS
                 }
             }
             menuStrip1.Visible = General.IsAdmin;
-            Timer tickerTimer = new Timer();
-            var lbl = new Label()
-            {
-                Height = 80, // Set your preferred height
-                Font = new Font("jameel noori nastaleeq", 30, FontStyle.Bold), // Use Urdu font
-                ForeColor = Color.Black,
-                AutoSize = true,
-                Location = new Point(-500, 0),
-                UseCompatibleTextRendering = true,
-                Text = "ملک حاجی صدیق کرناول اینڈ برادرز",
-                TextAlign = ContentAlignment.MiddleCenter
-            };
+            //Timer tickerTimer = new Timer();
+            animatedUrduLabel1.Text = "ملک حاجی صدیق کرناول اینڈ برادرز";
+            //var lbl = new Label()
+            //{
+            //    Height = 80, // Set your preferred height
+            //    Font = new Font("jameel noori nastaleeq", 30, FontStyle.Bold), // Use Urdu font
+            //    ForeColor = Color.Black,
+            //    AutoSize = true,
+            //    Location = new Point(-500, 0),
+            //    UseCompatibleTextRendering = true,
+            //    Text = "ملک حاجی صدیق کرناول اینڈ برادرز",
+            //    TextAlign = ContentAlignment.MiddleCenter
+            //};
             this.DoubleBuffered = true;
 
-            panel2.Height = lbl.Height;
-            panel2.Controls.Add(lbl);
+           // panel2.Height = animatedUrduLabel1.Height;
+           // panel2.Controls.Add(animatedUrduLabel1);
             panel2.BackColor = Color.Transparent;
-            lbl.BringToFront();
-            tickerTimer.Interval = 5; // Speed control karne ke liye (jitna kam, utna fast)
-            tickerTimer.Tick += (s, e) =>
-            {
-                lbl.BackColor = panel2.BackColor;
-                // Label ko right ki taraf move karein
-                lbl.Left += 2;
+            animatedUrduLabel1.BringToFront();
+            //tickerTimer.Interval = 5; // Speed control karne ke liye (jitna kam, utna fast)
+            //tickerTimer.Tick += (s, e) =>
+            //{
+            //    lbl.BackColor = panel2.BackColor;
+            //    // Label ko right ki taraf move karein
+            //    lbl.Left += 2;
 
-                // Agar label panel ki right side se poora bahar nikal jaye
-                if (lbl.Left > panel2.Width)
-                {
-                    // To wapas left side par (panel se bahar) bhej dein
-                    lbl.Left = -lbl.Width;
-                }
-            };
+            //    // Agar label panel ki right side se poora bahar nikal jaye
+            //    if (lbl.Left > panel2.Width)
+            //    {
+            //        // To wapas left side par (panel se bahar) bhej dein
+            //        lbl.Left = -lbl.Width;
+            //    }
+            //};
 
             // Animation shuru karein
-            tickerTimer.Start();
+           // tickerTimer.Start();
 
 
             timer = new Timer();

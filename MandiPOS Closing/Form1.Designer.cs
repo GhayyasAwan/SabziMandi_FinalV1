@@ -38,10 +38,10 @@
             this.label4 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.label5 = new System.Windows.Forms.Label();
             this.textBox6 = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
+            this.textBox5 = new System.Windows.Forms.TextBox();
+            this.label5 = new System.Windows.Forms.Label();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -118,6 +118,7 @@
             this.button1.TabIndex = 8;
             this.button1.Text = "Check Connection";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // groupBox1
             // 
@@ -131,22 +132,6 @@
             this.groupBox1.TabIndex = 9;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "New Database";
-            // 
-            // textBox5
-            // 
-            this.textBox5.Location = new System.Drawing.Point(19, 47);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(380, 27);
-            this.textBox5.TabIndex = 11;
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(15, 23);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(181, 21);
-            this.label5.TabIndex = 10;
-            this.label5.Text = "New Database Name";
             // 
             // textBox6
             // 
@@ -163,6 +148,22 @@
             this.label6.Size = new System.Drawing.Size(181, 21);
             this.label6.TabIndex = 12;
             this.label6.Text = "New Database Name";
+            // 
+            // textBox5
+            // 
+            this.textBox5.Location = new System.Drawing.Point(19, 47);
+            this.textBox5.Name = "textBox5";
+            this.textBox5.Size = new System.Drawing.Size(380, 27);
+            this.textBox5.TabIndex = 11;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(15, 23);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(181, 21);
+            this.label5.TabIndex = 10;
+            this.label5.Text = "New Database Name";
             // 
             // Form1
             // 
